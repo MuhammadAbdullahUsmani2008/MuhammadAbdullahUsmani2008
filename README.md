@@ -1,18 +1,18 @@
-<a href="https://muhammadabdullahusmani.vercel.app">
+<a href="https://muhammadabdullahusmani.com">
   <img src="./assets/banner.jpg" alt="Muhammad Abdullah Usmani - Full Stack Developer, Pakistan" width="100%">
 </a>
 
 <div align="center">
 
-<a href="https://muhammadabdullahusmani.vercel.app">
+<a href="https://muhammadabdullahusmani.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=640&height=48&lines=Full+Stack+Developer+from+Pakistan;React+%26+Next.js+on+the+front;Python%2C+FastAPI+%26+MongoDB+on+the+back;WordPress+%26+WooCommerce+stores;Designed%2C+built+and+deployed+end+to+end" alt="Full Stack Developer from Pakistan. React and Next.js on the front. Python, FastAPI and MongoDB on the back.">
 </a>
 
 <br>
 
-<a href="https://muhammadabdullahusmani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-muhammadabdullahusmani.vercel.app-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio"></a>
+<a href="https://muhammadabdullahusmani.com"><img src="https://img.shields.io/badge/Portfolio-muhammadabdullahusmani.com-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/muhammad-abdullah-a31b16331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
-<a href="https://muhammadabdullahusmani.vercel.app/#contact"><img src="https://img.shields.io/badge/Hire_me-Open_to_work-2EA043?style=for-the-badge&logo=handshake&logoColor=white&labelColor=0D1117" alt="Open to work"></a>
+<a href="https://muhammadabdullahusmani.com/#contact"><img src="https://img.shields.io/badge/Hire_me-Open_to_work-2EA043?style=for-the-badge&logo=handshake&logoColor=white&labelColor=0D1117" alt="Open to work"></a>
 
 </div>
 
@@ -97,7 +97,7 @@ I'm **Muhammad Abdullah Usmani**, a full stack developer from Pakistan. I build 
 </table>
 
 <p align="center">
-  <a href="https://muhammadabdullahusmani.vercel.app/#work">See them all on my portfolio ↗</a>
+  <a href="https://muhammadabdullahusmani.com/#work">See them all on my portfolio ↗</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/MuhammadAbdullahUsmani2008/my-portfolio">Portfolio source code</a>
 </p>
@@ -125,7 +125,7 @@ I'm **Muhammad Abdullah Usmani**, a full stack developer from Pakistan. I build 
 I'm open to freelance projects, collaborations and full-time roles. If you need a website, an online store or a web app built and launched, reach out through my portfolio or LinkedIn.
 
 <p align="center">
-  <a href="https://muhammadabdullahusmani.vercel.app/#contact"><img src="https://img.shields.io/badge/Start_a_project-00D9FF?style=for-the-badge&logo=rocket&logoColor=0D1117" alt="Start a project"></a>
+  <a href="https://muhammadabdullahusmani.com/#contact"><img src="https://img.shields.io/badge/Start_a_project-00D9FF?style=for-the-badge&logo=rocket&logoColor=0D1117" alt="Start a project"></a>
   <a href="https://www.linkedin.com/in/muhammad-abdullah-a31b16331/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn"></a>
 </p>
 
